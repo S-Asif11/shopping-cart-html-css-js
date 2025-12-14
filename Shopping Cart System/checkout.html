@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="color: white;">Checkout</h1>
+<p style="color: white;">Thank you for shopping!</p>
+
+<button onclick="placeOrder()">Place Order</button>
+
+<script>
+function placeOrder() {
+    localStorage.removeItem("shopping_cart");
+    alert("Order placed successfully!");
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
